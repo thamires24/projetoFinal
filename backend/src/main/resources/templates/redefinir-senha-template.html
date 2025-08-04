@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redefinir Senha - Pizza Stock Manager</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            margin: 0;
+            padding: 0;
+            -webkit-text-size-adjust: 100%;
+            -ms-text-size-adjust: 100%;
+            width: 100% !important;
+            min-width: 100%;
+        }
+        .container {
+            max-width: 600px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            border: 1px solid #e0e0e0; 
+        }
+        .header {
+            background-color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #eeeeee;
+        }
+        .header img {
+            max-width: 80px; 
+            height: auto;
+            display: block;
+            margin: 0 auto 10px auto;
+        }
+        .header h1 {
+            color: #FFBC1C; 
+            font-size: 24px;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .content {
+            padding: 30px;
+            color: #6B4226; 
+            line-height: 1.6;
+        }
+        .content h2 {
+            color: #A0000C; 
+            font-size: 28px;
+            margin-top: 0;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .button-container {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .button {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #A0000C; 
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .button:hover {
+            background-color: #BD2915; 
+        }
+        .footer {
+            background-color: #A0000C; 
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+            border-top: 1px solid #eeeeee;
+        }
+        .footer img {
+            max-width: 40px;
+            height: auto;
+            margin-bottom: 10px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .small-text {
+            font-size: 13px;
+            color: #6B4226;
+            margin-top: 25px;
+        }
+        .warning-text {
+            font-weight: bold;
+            color: #A0000C; 
+        }
+        .link-text {
+            color: #A0000C; 
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://i.imgur.com/YR90z6o.png" alt="Pizza Stock Manager - Logo"> <h1>Pizza Stock Manager</h1>
+        </div>
+        <div class="content">
+            <h2>Esqueceu a senha?</h2>
+            <p>Olá {{nome}},</p>
+            <p>Você solicitou a redefinição da sua senha. Clique no botão abaixo para redefinir:</p>
+            <div class="button-container">
+                <a href="{{resetUrl}}" class="button">Redefinir</a>
+            </div>
+            <p>Ou acesse diretamente clicando <a href="{{resetUrl}}" class="link-text">aqui</a>.</p>
+            <p class="small-text">
+                <span class="warning-text">ATENÇÃO!</span> Nunca compartilhe seu código de acesso com ninguém. O Pizza Stock Manager não liga solicitando seu código de autenticação.
+            </p>
+            <p class="small-text">Este link expirará em {{validadeHoras}} hora(s).</p>
+        </div>
+        <div class="footer">
+			<img src="https://i.imgur.com/ncZXbAH.png" alt="Pizza Stock Manager - Pizza Feliz - Rodapé"> <p>Central de Ajuda | Suporte a colaboradores</p>
+        </div>
+    </div>
+</body>
+</html>

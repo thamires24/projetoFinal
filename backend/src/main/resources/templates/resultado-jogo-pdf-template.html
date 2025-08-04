@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Relatório de Resultados do Jogo</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 20px;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            border: 1px solid #ddd;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color: #34495e;
+            margin-top: 25px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 5px;
+        }
+        .section {
+            margin-bottom: 15px;
+        }
+        .section p {
+            margin: 5px 0;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #e74c3c;
+        }
+        .score {
+            font-size: 2em;
+            font-weight: bold;
+            color: #27ae60;
+            text-align: center;
+            margin: 20px 0;
+            padding: 10px;
+            background-color: #ecf0f1;
+            border-radius: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: left;
+        }
+        th {
+            background-color: #f2f2f2;
+            color: #555;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 0.8em;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Relatório de Resultados do Jogo</h1>
+
+        <div class="section">
+            <p><span class="highlight">Jogo:</span>{{idJogo}})</p>
+        </div>
+
+        <div class="score">
+            Pontuação Final: {{pontuacaoFinal}} pontos
+        </div>
+
+        <h2>Desempenho da Produção</h2>
+        <table>
+            <tr>
+                <th>Métrica</th>
+                <th>Valor</th>
+                <th>Pontos por Unidade</th>
+            </tr>
+            <tr>
+                <td>Pedidos Produzidos</td>
+                <td>{{pedidosProduzidos}}</td>
+                <td>N/A</td>
+            </tr>
+            <tr>
+                <td>Pizzas Produzidas</td>
+                <td>{{pizzasProduzidas}}</td>
+                <td>+{{pontosPorPizzaProduzida}}</td>
+            </tr>
+            <tr>
+                <td>Pedidos Rejeitados</td>
+                <td>{{pedidosRejeitados}}</td>
+                <td>N/A</td>
+            </tr>
+            <tr>
+                <td>Pizzas Rejeitadas</td>
+                <td>{{pizzasRejeitadas}}</td>
+                <td>-{{pontosPerdidosPorPizzaRejeitada}}</td>
+            </tr>
+        </table>
+
+        <h2>Gestão de Estoque</h2>
+        <table>
+            <tr>
+                <th>Métrica</th>
+                <th>Valor</th>
+                <th>Pontos por Unidade</th>
+                <th>Total Pontos Perdidos</th>
+            </tr>
+            <tr>
+                <td>Entregas Pedidas</td>
+                <td>{{entregasPedidas}}</td>
+                <td>N/A</td>
+                <td>N/A</td>
+            </tr>
+            <tr>
+                <td>Estoque Excedente Total</td>
+                <td>{{estoqueExcedenteTotal}}</td>
+                <td>-{{pontosPerdidosPorExcedenteEstoque}}</td>
+                <td>N/A</td>
+            </tr>
+            <tr>
+                <td>Ciclos com Estoque Baixo</td>
+                <td>{{totalCiclosComEstoqueBaixo}}</td>
+                <td>-{{pontosPerdidosPorFaltaEstoque}}</td>
+                <td>{{pontosPerdidosFaltaEstoque}}</td>
+            </tr>
+            <tr>
+                <td>Estoque Perdido Total</td>
+                <td>{{estoquesPerdidos}}</td>
+                <td>-{{pontosPerdidosPorEstoquePerdido}}</td>
+                <td>{{pontosPerdidosEstoquePerdido}}</td>
+            </tr>
+        </table>
+
+        <div class="footer">
+            Gerado automaticamente pelo Pizza Stock Manager em {{dataGeracao}}
+        </div>
+    </div>
+</body>
+</html>

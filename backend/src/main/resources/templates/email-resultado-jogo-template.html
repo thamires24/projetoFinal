@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Resultados do Jogo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            width: 100%;
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid #eee;
+            border-radius: 5px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        p {
+            margin-bottom: 10px;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #3498db;
+        }
+        .header {
+            background-color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #eeeeee;
+        }
+        .header img {
+            max-width: 80px; 
+            height: auto;
+            display: block;
+            margin: 0 auto 10px auto;
+        }
+        .header h1 {
+            color: #FFBC1C; 
+            font-size: 24px;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .footer {
+            background-color: #A0000C; 
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            font-size: 12px;
+            border-top: 1px solid #eeeeee;
+        }
+        .footer img {
+            max-width: 40px;
+            height: auto;
+            margin-bottom: 10px;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .small-text {
+            font-size: 13px;
+            color: #6B4226;
+            margin-top: 25px;
+        }
+        .warning-text {
+            font-weight: bold;
+            color: #A0000C; 
+        }
+        .link-text {
+            color: #A0000C; 
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://i.imgur.com/YR90z6o.png" alt="Pizza Stock Manager - Logo"/> <h1>Pizza Stock Manager</h1>
+        </div>
+        <h1>Olá, {{nomeUsuario}}!</h1>
+        <p>Seu jogo com ID <span class="highlight">'{{idJogo}}'</span> foi finalizado e os resultados estão disponíveis.</p>
+        <p>Sua pontuação final é: <span class="highlight">{{pontuacaoFinal}}</span> pontos.</p>
+        <p>Para ver o relatório completo e detalhado do seu desempenho, por favor, verifique o PDF anexado a este e-mail.</p>
+        <p>Obrigado por jogar!</p>
+        <p>Atenciosamente,</p>
+        <p>A Equipe Pizza Stock Manager</p>
+        <div class="footer">
+			<img src="https://i.imgur.com/ncZXbAH.png" alt="Pizza Stock Manager - Pizza Feliz - Rodapé"/> <p>Central de Ajuda | Suporte a colaboradores</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+.botao {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  background: #246531;
+  color: #fffbe6;
+  font-family: 'Atkinson Hyperlegible', Arial, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 20px;
+  padding: 0.3em 1.8em;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+  max-height: 50px;
+}
+
+.botao:hover,
+.botao:focus {
+  background: #198e3c;
+  outline: none;
+}
+
+.botaoAdicionar {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  background: #246531;
+  color: #fffbe6;
+  font-family: 'Atkinson Hyperlegible', Arial, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 20px;
+  padding: 0.3em 1.8em;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+
+.botaoAdicionar:hover,
+.botaoAdicionar:focus {
+  background: #198e3c;
+  outline: none;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.8em;
+  height: 1.8em;
+  border-radius: 50%;
+  font-size: 1.1em;
+  margin-right: 0.3em;
+  background: transparent;
+  color: #fffbe6;
+  font-weight: 700;
+}
+
+.label {
+  line-height: 1;
+}
+
+/* Responsivo em telas pequenas */
+@media (max-width: 480px) {
+  .botaoAdicionar {
+    font-size: 1rem;
+    padding: 0.6em 1.2em;
+  }
+}

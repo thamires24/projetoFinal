@@ -1,0 +1,206 @@
+@import url("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&display=swap");
+
+/* Container principal da tela de login */
+.loginContainer {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  gap: 10rem;
+  background-color: #FFBC1C;
+  font-family: 'Atkinson Hyperlegible', Arial, sans-serif;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Imagem de loading/logo */
+.loadingImage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 350px;
+  height: auto;
+  align-content: center;
+  justify-self: center;
+  animation: pulsateFwd 15s linear infinite both;
+}
+
+/* Animação */
+@keyframes pulsateFwd {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* Caixa de login */
+.loginBox {
+  display: flex;
+  background-color: #fff4e6;
+  padding: 3rem;
+  border-radius: 10px;
+  width: 100%;
+  flex-direction: column;
+  justify-self: center;
+  gap: 1rem;
+}
+
+/* Título de login */
+.loginBox h1 {
+  text-align: center;
+  margin: 1rem 0;
+  color: #6B4226;
+}
+
+/* Form */
+.loginBox form {
+  align-items: flex-start;
+}
+
+/* Abas de alternar usuário */
+.abas {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  background-color: transparent;
+  cursor: pointer;
+  min-height: 2rem;
+  border-bottom: 2px solid #6b4226;
+}
+
+.aba {
+  width: 120px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px 10px 0px 0px;
+  background-color: #7B131B;
+  color: #fff4e6;
+}
+
+.active {
+  background-color: #198e3c;
+  font-weight: bold;
+  border-radius: 10px 10px 0px 0px;
+  color: #fff4e6
+}
+
+/* Labels dos campos */
+.label {
+  font-weight: bold;
+  align-self: flex-start;
+  justify-content: center;
+}
+
+/* Campos de input */
+.input {
+  padding: 0.7rem;
+  border-radius: 5px;
+  border: none;
+  background-color: #fff;
+  color: #333;
+  font-weight: bold;
+  width: 100%;
+  margin-bottom: 0.8rem;
+}
+
+/* Botões */
+.botaoLogin {
+  background-color: #226034;
+  color: #fff4e6;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 250px;
+  font-weight: bold;
+  align-self: center;
+  margin-top: 1.5rem;
+  padding: 0.6rem;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.botaoLogin:hover {
+  background-color: #198E3C;
+}
+
+/* Texto de recuperação */
+.recuperarSenha {
+  font-size: 0.8rem;
+  text-align: center;
+  color: #555;
+  cursor: pointer;
+}
+
+/* Mensagem de login */
+.mensagem {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #226034;
+}
+
+/* Botão voltar do Recuperar Senha */
+.voltarLogin {
+  margin-top: 5px;
+  background-color: #226034;
+  font-size: 0.8rem;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 250px;
+  font-weight: bold;
+  align-self: center;
+  padding: 0.6rem;
+}
+
+/* Container de recuperação de senha */
+.senhaContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  width: 100%;
+}
+
+/* Box de recuperação de senha */
+.senhaBox {
+  background-color: #fff4e6;
+  padding: 2rem;
+  border-radius: 10px;
+  max-width: 400px;
+  width: 100%;
+}
+
+/* Responsividade */
+/* @media (max-width: 1306px) {
+  .loginContainer {
+    margin: 10rem;
+  }
+} */
+
+@media (max-width: 768px) {
+  .abas {
+    font-size: 1.2rem;
+    padding: 0rem 2rem;
+  }
+
+  .loginContainer {
+    flex-direction: column;
+    gap: 3rem;
+    /* margin: 5rem 2rem; */
+  }
+
+  .loadingImage {
+    width: 250px;
+  }
+
+  .loginBox {
+    padding: 2rem;
+  }
+}

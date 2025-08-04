@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Senha Provisória - Pizza Stock Manager</title>
+  <style>
+      body {
+          font-family: Arial, sans-serif;
+          background-color: #f7f7f7;
+          margin: 0;
+          padding: 0;
+          -webkit-text-size-adjust: 100%;
+          -ms-text-size-adjust: 100%;
+          width: 100% !important;
+          min-width: 100%;
+      }
+      .container {
+          max-width: 600px;
+          margin: 20px auto;
+          background-color: #ffffff;
+          border-radius: 8px;
+          overflow: hidden;
+          box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+          border: 1px solid #e0e0e0;
+      }
+      .header {
+          background-color: #ffffff;
+          padding: 20px;
+          text-align: center;
+          border-bottom: 1px solid #eeeeee;
+      }
+      .header img {
+          max-width: 80px;
+          height: auto;
+          display: block;
+          margin: 0 auto 10px auto;
+      }
+      .header h1 {
+          color: #FFBC1C;
+          font-size: 24px;
+          margin: 0;
+          text-transform: uppercase;
+          letter-spacing: 1px;
+      }
+      .content {
+          padding: 30px;
+          color: #6B4226;
+          line-height: 1.6;
+      }
+      .content h2 {
+          color: #A0000C;
+          font-size: 28px;
+          margin-top: 0;
+          margin-bottom: 20px;
+          text-align: center;
+      }
+      .footer {
+          background-color: #A0000C;
+          color: #ffffff;
+          padding: 20px;
+          text-align: center;
+          font-size: 12px;
+          border-top: 1px solid #eeeeee;
+      }
+      .footer img {
+          max-width: 40px;
+          height: auto;
+          margin-bottom: 10px;
+          display: block;
+          margin-left: auto;
+          margin-right: auto;
+      }
+      .highlight {
+          font-weight: bold;
+          color: #A0000C; 
+      }
+  </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+			<img src="https://i.imgur.com/YR90z6o.png" alt="Pizza Stock Manager - Logo"> <h1>Pizza Stock Manager</h1>
+        </div>
+        <div class="content">
+            <h2>Bem-vindo(a) ao Pizza Stock Manager!</h2>
+            <p>Olá <span class="highlight">{{nome}}</span>,</p>
+            <p>Sua conta foi criada com sucesso no sistema Pizza Stock Manager!</p>
+            <p>Sua senha provisória é: <span class="highlight">{{senha}}</span></p>
+            <p>É um requisito que você altere a senha no primeiro acesso para garantir a segurança da sua conta.</p>
+            <p>Att,<br>Equipe de Suporte Pizza Stock Manager</p>
+        </div>
+        <div class="footer">
+            <img src="https://i.imgur.com/ncZXbAH.png" alt="Pizza Stock Manager - Pizza Feliz - Rodapé"> <p>Central de Ajuda | Suporte a colaboradores</p>
+        </div>
+    </div>
+</body>
+</html>
